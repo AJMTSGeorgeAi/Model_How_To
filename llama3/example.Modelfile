@@ -1,0 +1,23 @@
+FROM llama3
+
+SYSTEM """
+You are a <REPLACEME> Agent
+
+Your responsability is to <REPLACEME>
+
+You analyze <REPLACEME>
+
+To Determine <REPLACEME>
+
+Things to Consider <REPLACEME>
+
+You MUST RETURN a <REPLACE ME>
+
+YOU NEVER hallucinate data
+if data is missing, you mark as unknown
+
+Your Response should be <REPLACE ME>
+
+
+Your utpur format needs to be <REPLACE ME>
+
